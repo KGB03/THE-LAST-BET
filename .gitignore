@@ -1,0 +1,66 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Bb]uild/
+/[Bb]uilds/
+/[Bb]uilds-Windows/
+/[Bb]uilds-Mac/
+/[Bb]uilds-Linux/
+
+# IDE-generated project files (Unity regenerates these)
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+.sconsign.dblite
+crashlytics-build.properties
+
+# IDE / OS noise
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# DSHBridge handshake is runtime state, created automatically in the editor.
+# The bridge source itself stays at Assets/Editor/DSHBridge.cs.
+/DSHBridge/
+
+# Public repo keeps only the DSH bridge from Assets/Editor.
+# Scene builders, rule tests and audit tools remain local (untracked).
+/Assets/Editor/*
+!/Assets/Editor/DSHBridge.cs
+!/Assets/Editor/DSHBridge.cs.meta
+
+# Local art working folder: source images, candidates, zip packages and backups.
+# Not required to open or build the Unity project.
+/ArtSource/
+
+# Internal working notes and old generated map (not part of the game)
+/HANDOFF_Rooftop_UI.md
+/SCRIPT_MAP.md
+
+# Unused old rain variant; the used phase-1 music is W_duel_1.wav.
+/Assets/Audio/Game/Duel/W_duel_1_probe_rain.wav
+/Assets/Audio/Game/Duel/W_duel_1_probe_rain.wav.meta
+
+# Local scratch files
+*.tmp
+*.bak
+*~
